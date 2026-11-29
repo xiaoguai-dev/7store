@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: long-chat-costs-more
+expected_outcome: |
+  先直接回答原因；用便利店比喻（店員記得越多、加班費越高；換班或寫摘要）解釋，附真名詞（上下文、開新對話、壓縮）；給出可行做法。

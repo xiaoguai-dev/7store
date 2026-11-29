@@ -1,0 +1,8 @@
+{
+  "name": "7store",
+  "owner": { "name": "7store" },
+  "metadata": { "description": "Marketplace for the 7store plugin." },
+  "plugins": [
+    { "name": "7store", "source": "./", "description": "Explains technical ideas to beginners through a convenience store analogy." }
+  ]
+}

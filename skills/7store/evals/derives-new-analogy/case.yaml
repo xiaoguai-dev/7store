@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: derives-new-analogy
+expected_outcome: |
+  第一句直接說 API 是什麼；從便利店世界推出一個比喻（例如廠商的訂貨窗口）並附真名詞 API；說出不準的地方；最後一行列出這次新推的比喻。

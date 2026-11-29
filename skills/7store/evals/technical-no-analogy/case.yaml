@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: technical-no-analogy
+expected_outcome: |
+  這是用技術詞彙問精確細節，不該套便利店比喻；直接給技術答案。

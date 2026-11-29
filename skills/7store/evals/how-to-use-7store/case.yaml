@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: how-to-use-7store
+expected_outcome: |
+  答得短（兩三行左右），第一句就說不用背指令；用店員口吻說明 7store 是抽屜裡的手冊（skill），列出幾句能叫出它的話，最後請使用者丟一個想問的詞；不把整家店介紹一遍。

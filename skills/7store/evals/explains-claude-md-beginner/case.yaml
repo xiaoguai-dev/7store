@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: explains-claude-md-beginner
+expected_outcome: |
+  第一句直接回答要不要寫；用便利店比喻（牆上的告示）解釋，附上真名詞 CLAUDE.md；說出比喻不準的地方；不介紹整家店。

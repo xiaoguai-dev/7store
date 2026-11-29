@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: names-codex-file
+expected_outcome: |
+  用便利店比喻解釋長期指示檔，附上的真名詞是 Codex 的 AGENTS.md（不是 CLAUDE.md）；先回答再比喻。

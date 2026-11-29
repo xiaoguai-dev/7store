@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: pr-short-plain
+expected_outcome: |
+  第一句直接說 PR 是什麼；用便利店比喻（改貨架申請單之類）附真名詞；白話，不帶出沒問到的技術詞。
