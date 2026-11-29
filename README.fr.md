@@ -6,7 +6,7 @@
 
 <p align="center">Comprendre les outils d'IA grâce à une supérette.</p>
 
-<p align="center"><a href="README.md">English</a> · <a href="README.es.md">Español</a> · <b>Français</b> · <a href="README.de.md">Deutsch</a> · <a href="README.ko.md">한국어</a> · <a href="README.ja.md">日本語</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.zh-CN.md">简体中文</a></p>
+<p align="center"><a href="README.md">English</a> · <a href="README.es.md">Español</a> · <b>Français</b> · <a href="README.de.md">Deutsch</a> · <a href="README.ko.md">한국어</a> · <a href="README.ja.md">日本語</a> · <a href="README.zh-Hant.md">繁體中文</a> · <a href="README.zh-Hans.md">简体中文</a></p>
 
 > Si les outils d'IA vous donnent mal à la tête, voyez-les comme un jeu de gestion. Vous tenez une supérette. Vous êtes le patron ; l'IA est le vendeur.
 

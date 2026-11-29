@@ -6,7 +6,7 @@
 
 <p align="center">KI-Werkzeuge verstehen – mit einem kleinen Laden um die Ecke.</p>
 
-<p align="center"><a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <b>Deutsch</b> · <a href="README.ko.md">한국어</a> · <a href="README.ja.md">日本語</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.zh-CN.md">简体中文</a></p>
+<p align="center"><a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <b>Deutsch</b> · <a href="README.ko.md">한국어</a> · <a href="README.ja.md">日本語</a> · <a href="README.zh-Hant.md">繁體中文</a> · <a href="README.zh-Hans.md">简体中文</a></p>
 
 > Wenn dir KI-Werkzeuge Kopfschmerzen machen, stell sie dir als Wirtschaftssimulation vor. Du führst einen kleinen Laden. Du bist der Inhaber, die KI ist der Verkäufer.
 

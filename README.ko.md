@@ -6,7 +6,7 @@
 
 <p align="center">편의점 하나로 AI 도구의 말을 알아듣기.</p>
 
-<p align="center"><a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <b>한국어</b> · <a href="README.ja.md">日本語</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.zh-CN.md">简体中文</a></p>
+<p align="center"><a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <b>한국어</b> · <a href="README.ja.md">日本語</a> · <a href="README.zh-Hant.md">繁體中文</a> · <a href="README.zh-Hans.md">简体中文</a></p>
 
 > AI 도구 때문에 머리가 아프다면, 경영 시뮬레이션 게임이라고 생각해 보세요. 당신은 편의점을 열었습니다. 당신은 사장, AI는 점원입니다.
 
