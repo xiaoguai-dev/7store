@@ -27,13 +27,6 @@
 | 常駐指示（例如 `CLAUDE.md`） | 牆上的告示，每個店員一上班就先讀 |
 | skill | 抽屜裡的 SOP 手冊，要用的時候才拿出來 |
 
-| | |
-|---|---|
-| <img src="assets/scene-03-context.jpg" alt="店員頭上的記事泡泡越塞越滿，櫃檯上的硬幣越疊越高"> | <img src="assets/scene-04-new-shift.jpg" alt="小柴下班，黑柴接班，頭上的泡泡是空的"> |
-| 記得越多，加班費越高 | 開新對話＝換一班 |
-| <img src="assets/scene-05-wall-notice.jpg" alt="店員抬頭看牆上的告示"> | <img src="assets/scene-07-drawer-manual.jpg" alt="店員從抽屜拿出 SOP 手冊"> |
-| 牆上的告示 | 抽屜裡的手冊 |
-
 完整的對照（外掛、市集、子代理、MCP……）在 [`skills/7store/references/glossary.md`](skills/7store/references/glossary.md)。
 
 ## 安裝
