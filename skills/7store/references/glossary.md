@@ -44,7 +44,7 @@ Common derivations, use them as they are:
 | Git (version history) | The store's shelf album | Photos of the shelves kept in order of time |
 | Commit | A photo of the shelves, filed | Goes into the album; any photo can be gone back to |
 | GitHub | A warehouse the owner rents outside the store | Push a copy there, others take it from there, and a copy survives if the computer breaks |
-| MCP server, connector | An outside company's machine in the store, like a bank's ATM | The clerk goes over and operates it for you; one machine per company, with many buttons (withdraw, check balance, transfer); a step that needs you yourself, like entering a PIN, is left to you. MCP itself is the shared plug standard every such machine follows |
+| MCP server, connector | An outside company's machine in the store, like a bank's ATM or a multi-function printer that prints tickets and documents | The clerk goes over and operates it for you; one machine per company, with many buttons (withdraw, check balance, transfer); a step that needs you yourself, like entering a PIN, is left to you. MCP itself is the shared plug standard every such machine follows |
 | A new conversation | A shift change | The longer one clerk stays, the easier earlier details slip; the next shift's clerk (same grade, knows nothing of the last shift) starts at base pay and picks the work up from what is written down |
 | Compacting a conversation | The clerk writes this shift's work so far into a summary | Still the same clerk; the overtime pay for each task drops, but whatever the summary left out is forgotten |
 | Old conversation records | The ledger roll in the back storeroom | Every word is there; nobody reads it unless asked |
