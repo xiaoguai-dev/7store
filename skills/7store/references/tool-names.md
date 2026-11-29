@@ -63,13 +63,13 @@ Free users have moved to Antigravity CLI.
 - MCP: `mcp.json`, location depends on the editor
 - Not found: memory, settings file, compact command
 
-## WorkBuddy / CodeBuddy Code (Tencent, checked 2026-11-28)
-Both share the `.codebuddy/` folder; WorkBuddy's on-screen names are in parentheses.
+## WorkBuddy / CodeBuddy Code (Tencent, checked 2026-11-28; WorkBuddy folders 2026-11-29)
+CodeBuddy Code uses the `.codebuddy/` folder; WorkBuddy keeps its own global layer in `~/.workbuddy/` (seen in 5.11.3). WorkBuddy's on-screen names are in parentheses.
 - Project: 项目; a conversation: 任务 (WorkBuddy)
 - Standing instructions: `CODEBUDDY.md`, `.codebuddy/rules/` (WorkBuddy: 指令); global at `~/.codebuddy/CODEBUDDY.md`; reads `AGENTS.md` when the project has no `CODEBUDDY.md`
-- Global layer: `~/.codebuddy/`
-- Settings: `~/.codebuddy/settings.json`, project `.codebuddy/settings.json`
-- Skills: 技能, `.codebuddy/skills/`
+- Global layer: `~/.codebuddy/` (WorkBuddy: `~/.workbuddy/`)
+- Settings: `~/.codebuddy/settings.json` (WorkBuddy: `~/.workbuddy/settings.json`), project `.codebuddy/settings.json`
+- Skills: 技能, `.codebuddy/skills/`; WorkBuddy's global ones in `~/.workbuddy/skills/`
 - Custom assistants: 专家 (WorkBuddy)
 - Subagents: `.codebuddy/agents/`
 - Memory: CodeBuddy Code's auto memory is in `~/.codebuddy/memories/`, with `MEMORY.md` as the index, viewed with `/memory`. WorkBuddy's memory is on by default and tidies each day's conversations overnight; which file it is stored in was not found
