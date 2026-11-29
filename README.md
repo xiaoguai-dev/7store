@@ -1,82 +1,82 @@
 <p align="center">
-  <img src="assets/hero.jpg" alt="一家便利店：老闆拿著板夾站在店裡，柴犬店員在櫃檯後面" width="720">
+  <img src="assets/hero.jpg" alt="A convenience store: the owner stands in the aisle with a clipboard, a Shiba Inu clerk waits behind the counter" width="720">
 </p>
 
 <h1 align="center">7store</h1>
 
-<p align="center">用一家便利店，聽懂 AI 工具在說什麼。</p>
+<p align="center">Make sense of AI tools through one convenience store.</p>
 
-<p align="center"><b>繁體中文</b> · <a href="README.en.md">English</a></p>
+<p align="center"><b>English</b> · <a href="README.ja.md">日本語</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
-> 如果用 AI 讓你頭很大，試試把它當成一個模擬經營遊戲。你開了一家便利店。你是老闆，AI 是店員。
+> If AI tools make your head spin, try treating them like a store management game. You run a convenience store. You are the owner; the AI is the clerk.
 
-7store 是一本放進抽屜的手冊（一個 skill）。它只教 AI 一件事：遇到你聽不懂的東西，就用這家便利店打比方給你聽。每次先直接回答，再用店裡的東西說明為什麼，最後把真正的名字還給你，下次在畫面上看到就認得。
+7store is a manual you put in the drawer (a skill). It teaches the AI one thing: when you hit something you don't understand, explain it with this convenience store. Each answer gives the plain answer first, uses something in the store to show why, and then hands you back the real name, so you recognise it the next time it shows up on screen.
 
-## 一張表看懂這家店
+## The store at a glance
 
-| 你在 AI 工具裡看到的 | 在店裡是什麼 |
+| What you see in the AI tool | What it is in the store |
 |---|---|
-| 你（使用者） | 老闆 |
-| 大模型（Claude、GPT、Gemini） | 店員 |
-| 一個對話 | 一班；開新對話就是換班，下一班的店員不記得上一班的事 |
-| context | 店員這一班腦子裡裝著的所有東西；裝得越多，加班費越高 |
-| 常駐指示（例如 `CLAUDE.md`） | 牆上的告示，每個店員一上班就先讀 |
-| skill | 抽屜裡的 SOP 手冊，要用的時候才拿出來 |
+| You (the user) | The owner |
+| The model (Claude, GPT, Gemini) | The clerk |
+| A conversation | One shift; a new conversation is a shift change, and the next clerk knows nothing of the last shift |
+| Context | Everything the clerk is holding in mind this shift; the more they hold, the higher the overtime pay |
+| Standing instructions (such as `CLAUDE.md`) | The notice on the wall, read by every clerk at the start of a shift |
+| Skill | An SOP manual in the drawer, taken out only when needed |
 
-完整的對照（外掛、市集、子代理、MCP……）在 [`skills/7store/references/glossary.md`](skills/7store/references/glossary.md)。
+The full set (plugins, marketplaces, subagents, MCP…) is in [`skills/7store/references/glossary.md`](skills/7store/references/glossary.md).
 
-## 安裝
+## Install
 
-**你需要先有**：裝好的 [Claude Code](https://docs.claude.com/en/docs/claude-code/setup)。
+**You need**: [Claude Code](https://docs.claude.com/en/docs/claude-code/setup), already installed.
 
-1. 在 Claude Code 的**對話框**裡，一次貼一行：
+1. In Claude Code's **chat box**, paste one line at a time:
 
    ```
    /plugin marketplace add xiaoguai-dev/7store
    /plugin install 7store@7store
    ```
 
-2. 跳出範圍選項時，選 **Install for you**（給你自己的所有專案用）。
-3. 開一個新對話，打「7store 怎麼用？」。它用兩三行回答你，就是裝好了。
+2. When asked for a scope, choose **Install for you** (all of your projects).
+3. Start a new conversation and type "How do I use 7store?". A two- or three-line answer means it is installed.
 
-這個外掛只有說明文字，不會在你的電腦上執行任何程式。
+This plugin is text only; it runs no programs on your computer.
 
 <details>
-<summary>用的不是 Claude Code？</summary>
+<summary>Not using Claude Code?</summary>
 
-會讀 skill 資料夾的 AI 工具（例如 Codex），把 `skills/7store` 整個資料夾複製到那個工具的 skills 資料夾就好。各家工具把告示、手冊叫成什麼，寫在 [`tool-names.md`](skills/7store/references/tool-names.md)。
+For AI tools that read skill folders (such as Codex), copy the whole `skills/7store` folder into that tool's skills folder. What each tool calls the notice and the manuals is in [`tool-names.md`](skills/7store/references/tool-names.md).
 
 </details>
 
-## 怎麼叫它
+## How to call it
 
-不用背指令。像平常一樣說話就好：
+No commands to learn. Just talk:
 
-- 「我是小白，token 是什麼？」
-- 「聽不懂，打個比方。」
-- 「用 7store 的方式講一次。」
-- 「7store 怎麼用？」
+- "I'm new to this. What is a token?"
+- "You lost me. Give me an analogy."
+- "Explain it the 7store way."
+- "How do I use 7store?"
 
-你用技術詞發問、或要精確的技術細節時，它不會硬套比喻。
+When you ask in technical terms or want exact technical detail, it will not force an analogy.
 
-## 更新與移除
+## Update and remove
 
-- **更新**：在對話框打 `/plugin`，選 Marketplaces → 7store → Update marketplace。
-- **移除**：在對話框打 `/plugin`，到 Installed 找到 7store 移除；或在電腦的**終端機**（不是對話框）打：
+- **Update**: in the chat box, type `/plugin`, then Marketplaces → 7store → Update marketplace.
+- **Remove**: in the chat box, type `/plugin` and remove 7store under Installed; or in your computer's **terminal** (not the chat box):
 
   ```
   claude plugin uninstall 7store@7store
   ```
 
 <details>
-<summary>常見問題</summary>
+<summary>FAQ</summary>
 
-- **貼了指令沒反應**：確認是貼在 Claude Code 的對話框，不是終端機；一次貼一行。
-- **裝好了，但它沒用比喻**：直接說「用 7store 的方式講」或「我是小白」。
-- **比喻跟影片裡說的不太一樣**：以這裡的對照表為準，影片是較早的版本。
+- **Nothing happens after pasting**: make sure you pasted into Claude Code's chat box, not the terminal, one line at a time.
+- **Installed, but no analogy**: say "explain it the 7store way" or "I'm new to this".
+- **The analogies differ a little from the video**: go by the table here; the video is an earlier version.
 
 </details>
 
-## 授權
+## License
 
 [MIT](LICENSE)
