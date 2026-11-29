@@ -38,8 +38,8 @@ Common derivations, use them as they are:
 | Subagent | A clerk brought in for one task | Called in by the clerk on shift, possibly of another grade; knows only what it is told, hands in a report when done and leaves |
 | Custom assistant | A fixed post with its own job brief | Whoever stands at this post follows the brief every time; not a different clerk; a subagent is someone brought in once, this is a post |
 | A skill's description | The manual's cover | Every task means scanning every cover, so covers stay short |
-| Plugin, extension (`plugin`, `extension`) | A kit for one line of work, ordered from the catalog | Everything that line of work needs in one box: usually a manual at the centre, with the doorbells, errand services and equipment that go with it; some kits have no manual; in together, out together |
-| Marketplace (`marketplace`) | Order catalog | Lists what kits there are and where to get them; the owner ticks one and it is delivered and set up, for headquarters or for one branch |
+| Plugin, extension (`plugin`, `extension`; in Chinese write 插件, never 外掛 or 外挂) | A kit for one line of work, ordered from the catalog | Everything that line of work needs in one box: usually a manual at the centre, with the doorbells, errand services and equipment that go with it; some kits have no manual; in together, out together |
+| Marketplace (`marketplace`; in Chinese write 市場, Simplified 市场, never 市集) | Order catalog | Lists what kits there are and where to get them; the owner ticks one and it is delivered and set up, for headquarters or for one branch |
 | Install | Unpacking the kit and setting it up | Manuals go into the drawer, doorbells onto the door, errand services get switched on; installing a lone skill is just putting the manual in the drawer |
 | Git (version history) | The store's shelf album | Photos of the shelves kept in order of time |
 | Commit | A photo of the shelves, filed | Goes into the album; any photo can be gone back to |

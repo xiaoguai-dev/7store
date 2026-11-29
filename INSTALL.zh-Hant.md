@@ -1,6 +1,6 @@
 <!--
 草稿，2026-11-29。只存本機，未發布。
-在這台 Mac 實測過：Claude Code（外掛）、Codex（~/.agents/skills/）、WorkBuddy（~/.workbuddy/skills/）、ChatGPT 網頁版的 Skills 頁（簡體中文畫面）。
+在這台 Mac 實測過：Claude Code（插件）、Codex（~/.agents/skills/）、WorkBuddy（~/.workbuddy/skills/）、ChatGPT 網頁版的 Skills 頁（簡體中文畫面）。
 依官方文件寫、這裡沒實測：Gemini CLI、Cursor、GitHub Copilot、Qwen Code、Kiro、Gemini App、Claude App。
 not verified yet（尚未確認）：
 - 取得檔案：Gitee 的下載按鈕名稱
@@ -18,7 +18,7 @@ not verified yet（尚未確認）：
 
 工具：Claude Code · Codex · Gemini CLI · Cursor · GitHub Copilot · WorkBuddy / CodeBuddy Code · Qwen Code · Kiro · ChatGPT · Gemini App · Claude App
 
-## 取得檔案（除了 Claude Code 外掛裝法，其他都要先做這步）
+## 取得檔案（除了 Claude Code 插件裝法，其他都要先做這步）
 
 1. 打開 https://github.com/xiaoguai-dev/7store 。GitHub 很慢或打不開，就改用鏡像 https://gitee.com/xiaoguai-dev/7store 。
 2. GitHub：按綠色的 **Code** 按鈕，再按 **Download ZIP**。Gitee：找下載按鈕（常寫著「克隆/下载」），選 ZIP 下載（Gitee 的按鈕名稱尚未確認）。
@@ -53,11 +53,11 @@ not verified yet（尚未確認）：
 - 貼了沒反應：你貼到終端機了，或兩行一起貼。要貼在對話框，一次一行。
 - `marketplace add` 失敗或卡住：連不上 GitHub。改用 Gitee 的 zip 和上面的複製指令。
 - 裝好了但舊對話不知道：開一個新對話。
-- 兩種裝法只選一種（外掛或複製資料夾），不要兩種都做。
+- 兩種裝法只選一種（插件或複製資料夾），不要兩種都做。
 
 ## 2. Codex
 
-**你需要先有**：裝好的 Codex（App、CLI 或編輯器外掛都可以）；「取得檔案」那一步的檔案。
+**你需要先有**：裝好的 Codex（App、CLI 或編輯器插件都可以）；「取得檔案」那一步的檔案。
 
 **一步一步做**：在終端機貼：
 - Mac：`mkdir -p ~/.agents/skills && cp -R ~/Downloads/7store-main/skills/7store ~/.agents/skills/`
@@ -114,7 +114,7 @@ not verified yet（尚未確認）：
 **怎麼確認裝好了**：開一個**新對話**（在編輯器裡就用 agent 模式），問「7store 怎麼用？」。回答開頭是粗體的 **7store**，用兩三行回答你。
 
 **常見卡關**
-- 編輯器裡沒用上：把對話切到 agent 模式，或更新編輯器和 Copilot 外掛。
+- 編輯器裡沒用上：把對話切到 agent 模式，或更新編輯器和 Copilot 插件。
 - 還是沒看到：把編輯器或 CLI 關掉再打開。
 - Copilot 也會讀 `~/.agents/skills/`，放一份就夠。
 

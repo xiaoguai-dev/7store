@@ -23,7 +23,7 @@
 | 常駐指示（例如 `CLAUDE.md`） | 牆上的告示，每個店員一上班就先讀 |
 | skill | 抽屜裡的 SOP 手冊，要用的時候才拿出來 |
 
-完整的對照（外掛、市集、子代理、MCP……）在 [`skills/7store/references/glossary.md`](skills/7store/references/glossary.md)（英文）。
+完整的對照（插件、市場、子代理、MCP……）在 [`skills/7store/references/glossary.md`](skills/7store/references/glossary.md)（英文）。
 
 ## 安裝
 
@@ -41,7 +41,7 @@
 2. 跳出範圍選項時，選 **Install for you**（給你自己的所有專案用）。
 3. 開一個新對話，打「7store 怎麼用？」。它用兩三行回答你，就是裝好了。
 
-這個外掛只有說明文字，不會在你的電腦上執行任何程式。
+這個插件只有說明文字，不會在你的電腦上執行任何程式。
 
 <details>
 <summary>用的不是 Claude Code？</summary>
