@@ -27,6 +27,8 @@
 
 ## 설치
 
+도구별 자세한 설치 안내(영어): [INSTALL.md](INSTALL.md)
+
 **필요한 것**: 이미 설치된 [Claude Code](https://docs.claude.com/en/docs/claude-code/setup).
 
 1. Claude Code의 **대화창**에 한 줄씩 붙여 넣으세요:

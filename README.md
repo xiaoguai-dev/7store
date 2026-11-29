@@ -27,6 +27,8 @@ The full set (plugins, marketplaces, subagents, MCP…) is in [`skills/7store/re
 
 ## Install
 
+Step-by-step guide for every tool (Claude Code, Codex, ChatGPT, WorkBuddy and more): [INSTALL.md](INSTALL.md)
+
 **You need**: [Claude Code](https://docs.claude.com/en/docs/claude-code/setup), already installed.
 
 1. In Claude Code's **chat box**, paste one line at a time:

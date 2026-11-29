@@ -27,6 +27,8 @@ La lista completa (plugins, marketplaces, subagentes, MCP…) está en [`skills/
 
 ## Instalación
 
+Guía paso a paso para cada herramienta (en inglés): [INSTALL.md](INSTALL.md)
+
 **Necesitas**: [Claude Code](https://docs.claude.com/en/docs/claude-code/setup) ya instalado.
 
 1. En el **cuadro de chat** de Claude Code, pega una línea cada vez:

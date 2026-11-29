@@ -27,6 +27,8 @@
 
 ## インストール
 
+ツールごとの詳しいインストール手順（英語）：[INSTALL.md](INSTALL.md)
+
 **必要なもの**：インストール済みの [Claude Code](https://docs.claude.com/en/docs/claude-code/setup)。
 
 1. Claude Code の**チャット欄**に、1 行ずつ貼り付けます：

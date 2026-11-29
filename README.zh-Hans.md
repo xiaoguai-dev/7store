@@ -27,6 +27,8 @@
 
 ## 安装
 
+各家工具一步步的安装说明（Claude Code、Codex、ChatGPT、WorkBuddy 等）：[INSTALL.zh-Hans.md](INSTALL.zh-Hans.md)
+
 **你需要先有**：装好的 [Claude Code](https://docs.claude.com/en/docs/claude-code/setup)。
 
 1. 在 Claude Code 的**对话框**里，一次粘贴一行：
