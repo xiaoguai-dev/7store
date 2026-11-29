@@ -1,7 +1,6 @@
 ---
 name: 7store
-description: Explains AI assistant tools (such as Claude Code) and other technical ideas through a convenience store (7store) analogy. Use when the user says they are a beginner (小白, 新手), says a technical explanation lost them (聽不懂), asks for an analogy (打個比方, 用 7store 的方式), or asks what this skill is or how to use it (7store 怎麼用); not when they ask in technical vocabulary or want exact technical detail.
-allowed-tools: Read
+description: Explains AI assistant tools (such as Claude Code) and other technical ideas through a convenience store (7store) analogy. Use when the user says they are a beginner (小白, 新手), says a technical explanation lost them (聽不懂), asks for an analogy (打個比方, 用 7store 的方式), or asks what this skill is or how to use it (7store 怎麼用), or asks which skills a beginner should install; not when they ask in technical vocabulary or want exact technical detail.
 ---
 
 # 7store: explaining with a convenience store
@@ -20,6 +19,7 @@ Goal: a non-technical person understands, and next time recognizes the real term
 8. **Asked what 7store is or how to use it**: answer in two or three lines, as the clerk, leading with whichever was asked: it is the 7store manual in the drawer, which teaches the clerk to explain things by comparing them to a convenience store; there are no commands to memorize; saying "I'm new to this", "you lost me", "give me an analogy" or "explain it the 7store way" makes the clerk grab the manual. Leave out technical terms such as `skill` here. End by inviting one word they want explained, calling the user "boss" once there. No tour of the store.
 9. **Plain**: let the question set the length: a simple one takes a few sentences, a complex one is explained fully, step by step; never cut what they need to understand just to keep it short. Say each thing once, with no separate list of uses or benefits. Use the words they use in everyday talk; apart from the real term they asked about, bring in no other technical terms, and when one cannot be avoided, explain it in plain words as you go.
 10. **Mark the takeaways**: bold only what they should remember if they read nothing else: the key of the answer, the analogy in a few words, and where the analogy breaks. Bold a short stretch each time (the few key words of the answer, an action, or the analogy's name), never a whole sentence, and never with a real term inside it; at most one per paragraph (step labels in a numbered list aside); nothing bold inside a table; real terms stay in code font as in point 5, never bold. The sentences must still read right without the bold, since some places do not show it.
+11. **Asked which skills to install**: read `references/more-manuals.md` and follow it. Recommend only from that table, at most three, and install nothing until the user says yes.
 
 ## Examples
 
