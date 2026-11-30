@@ -21,7 +21,7 @@
 | Code | The steps the equipment runs | A manual is written for the clerk to read; code is written for the equipment to run |
 | Outside services, things on the internet | Suppliers outside the store | Reached only through an outside company's machine (like an ATM) or an order window |
 | Permissions | The permission card the owner gives the clerk | Anything not on the card, ask the owner first |
-| Hook (`hook`) | An alert beep | When something happens, a machine beeps by itself and acts, without relying on a clerk to remember: the coffee machine beeps when the coffee is ready, and a new online order beeps and prints its ticket by itself; some stop the action first, like the register beeping and showing an age check when it scans alcohol or cigarettes, so the sale goes through only once it is confirmed |
+| Hook (`hook`) | An alert beep | When something happens, a machine beeps by itself and acts, without relying on a clerk to remember: the coffee machine beeps when the coffee is ready; some stop the action first, like the register beeping and showing an age check when it scans alcohol or cigarettes, so the sale goes through only once it is confirmed |
 
 ## How to derive a new mapping
 
