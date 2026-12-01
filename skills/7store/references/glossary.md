@@ -70,7 +70,7 @@ When answering in Chinese, use these words for the store side (Traditional / Sim
 | A skill's description | 手冊的封面 | 手册的封面 |
 | Memory | 店裡的筆記本 | 店里的笔记本 |
 | Hook | 提示音 | 提示音 |
-| MCP server, connector | 外面公司放在店裡的機器（像 ATM、多功能打印機） | 外面公司放在店里的机器（像 ATM、多功能打印机） |
+| MCP server, connector | 外面公司放在店裡的機器（像銀行的 ATM、打印機） | 外面公司放在店里的机器（像银行的 ATM、打印机） |
 | Subagent | 為一件事叫來的店員 | 为一件事叫来的店员 |
 | Plugin | 業務包 | 业务包 |
 | Marketplace | 訂購目錄 | 订购目录 |
