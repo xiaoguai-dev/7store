@@ -43,6 +43,6 @@ Use one method per tool; using two gives every manual twice. The whole pack also
 - Codex (whole pack): `codex plugin marketplace add mattpocock/skills`, then `codex plugin add mattpocock-skills@mattpocock`
 - GitHub Copilot (whole pack): `copilot plugin marketplace add mattpocock/skills`, then `copilot plugin install mattpocock-skills@mattpocock`
 - Gemini CLI (only the everyday set of 7): `gemini skills install https://github.com/mattpocock/skills.git --path skills/productivity`
-- Grok Build (formerly Cursor), OpenCode, Devin, Windsurf, Amp, Pi: `npx skills@latest add mattpocock/skills -a <agent>`, ticking only the manuals above
+- Grok Build (formerly Cursor), OpenCode, Devin, Windsurf, Amp, Pi: `npx skills@latest add mattpocock/skills -a <agent>`, ticking only the manuals above; `<agent>` is the tool's name in lower case, and for Grok Build it is `cursor` (desktop app) or `grok` (TUI)
 
 The programmers' manuals need an issue tracker and a one-time `/setup-matt-pocock-skills`; the four workflow manuals from to-spec on do too, and choosing "Local markdown" means no GitHub is needed; grill-me, teach and to-questionnaire do not. Matt's instructions name no install method for tools such as WorkBuddy or the ChatGPT app, so do not recommend these there.
