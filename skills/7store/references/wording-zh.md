@@ -1,0 +1,30 @@
+# Fixed Chinese wording
+
+When answering in Chinese, use these words for the store side, every time. Anything not listed: translate once and keep it (SKILL.md rule 7). The analogies themselves are in `glossary.md`; this file only fixes the words. Traditional and Simplified use the same word; only the script differs. Real terms: plugin 插件, marketplace 市場 (Simplified 市场), hook 鉤子 (Simplified 钩子) or the English word.
+
+| Real term | Traditional Chinese | Simplified Chinese |
+|---|---|---|
+| The user | 老闆 | 老板 |
+| The model | 店員 | 店员 |
+| The AI assistant tool | 這家連鎖 | 这家连锁 |
+| A conversation | 一班 | 一班 |
+| A new conversation | 換班 | 换班 |
+| Context | 這一班腦子裡裝著的所有東西 | 这一班脑子里装着的所有东西 |
+| Usage | 店員的薪水（底薪＋加班費） | 店员的薪水（底薪＋加班费） |
+| Token | 店員薪水的計價單位 | 店员薪水的计价单位 |
+| Standing instructions | 牆上的告示 | 墙上的告示 |
+| Skill | 抽屜裡的 SOP 手冊 | 抽屉里的 SOP 手册 |
+| A skill's description | 手冊的封面 | 手册的封面 |
+| Memory | 店裡的筆記本 | 店里的笔记本 |
+| Hook | 提示音 | 提示音 |
+| MCP server, connector | 外面公司放在店裡的機器（像銀行的 ATM、打印機） | 外面公司放在店里的机器（像银行的 ATM、打印机） |
+| Subagent | 為一件事叫來的店員 | 为一件事叫来的店员 |
+| Plugin | 業務包 | 业务包 |
+| Marketplace | 訂購目錄 | 订购目录 |
+| Install | 拆包裝好 | 拆包装好 |
+| A project | 一家分店 | 一家分店 |
+| Files, folders | 文件是貨架上的東西，文件夾是貨架 | 文件是货架上的东西，文件夹是货架 |
+| Global | 總部 | 总部 |
+| The tool's settings | 店規 | 店规 |
+| Permissions | 老闆給店員的許可卡 | 老板给店员的许可卡 |
+| Computer use | 店員親手操作設備 | 店员亲手操作设备 |

@@ -1,0 +1,30 @@
+# Fixed French wording
+
+When answering in French, use these words for the store side, every time. Anything not listed: translate once and keep it (SKILL.md rule 7). The analogies themselves are in `glossary.md`; this file only fixes the words. Real terms stay in English as in the README: plugin, marketplace, hook, skill, context, token.
+
+| Real term | French |
+|---|---|
+| The user | Le patron |
+| The model | Le vendeur |
+| The AI assistant tool | Cette chaîne |
+| A conversation | Un service |
+| A new conversation | Un changement d'équipe |
+| Context | Tout ce que le vendeur a en tête pendant ce service |
+| Usage | Le salaire du vendeur (salaire de base + heures supplémentaires) |
+| Token | L'unité de calcul du salaire du vendeur |
+| Standing instructions | L'affiche au mur |
+| Skill | Un manuel de procédures dans le tiroir |
+| A skill's description | La couverture du manuel |
+| Memory | Le cahier du magasin |
+| Hook | Le bip d'alerte |
+| MCP server, connector | La machine d'une entreprise extérieure installée dans le magasin (comme un distributeur de billets ou une imprimante) |
+| Subagent | Un vendeur appelé pour une seule tâche |
+| Plugin | Un kit métier |
+| Marketplace | Le catalogue de commande |
+| Install | Déballer le kit et l'installer |
+| A project | Une succursale |
+| Files, folders | Un fichier est un article en rayon, un dossier est un rayon |
+| Global | Le siège |
+| The tool's settings | Le règlement du magasin |
+| Permissions | La carte d'autorisation que le patron donne au vendeur |
+| Computer use | Le vendeur manipule lui-même l'appareil |
