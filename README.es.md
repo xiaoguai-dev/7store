@@ -75,7 +75,6 @@ Si preguntas con términos técnicos o quieres detalles técnicos exactos, no fo
 
 - **No pasa nada al pegar**: asegúrate de pegar en el cuadro de chat de Claude Code, no en la terminal, y una línea cada vez.
 - **Instalado, pero no usa analogías**: di "explícamelo al estilo 7store" o "soy nuevo en esto".
-- **Las analogías son algo distintas a las del vídeo**: guíate por la tabla de aquí; el vídeo es una versión anterior.
 
 </details>
 

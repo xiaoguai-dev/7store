@@ -75,7 +75,6 @@ Wenn du in Fachbegriffen fragst oder genaue technische Details willst, zwingt es
 
 - **Nach dem Einfügen passiert nichts**: Prüfe, ob du ins Chatfeld von Claude Code eingefügt hast, nicht ins Terminal, und jeweils nur eine Zeile.
 - **Installiert, aber kein Vergleich**: Sag „Erklär es auf die 7store-Art“ oder „Ich bin neu hier“.
-- **Die Vergleiche weichen etwas vom Video ab**: Maßgeblich ist die Tabelle hier; das Video ist eine ältere Fassung.
 
 </details>
 

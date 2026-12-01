@@ -75,7 +75,6 @@ When you ask in technical terms or want exact technical detail, it will not forc
 
 - **Nothing happens after pasting**: make sure you pasted into Claude Code's chat box, not the terminal, one line at a time.
 - **Installed, but no analogy**: say "explain it the 7store way" or "I'm new to this".
-- **The analogies differ a little from the video**: go by the table here; the video is an earlier version.
 
 </details>
 

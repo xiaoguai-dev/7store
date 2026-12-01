@@ -75,7 +75,6 @@ Si vous posez la question en termes techniques ou voulez des détails techniques
 
 - **Rien ne se passe après avoir collé** : vérifiez que vous collez dans la zone de chat de Claude Code, pas dans le terminal, une ligne à la fois.
 - **Installé, mais pas d'analogie** : dites « explique-le à la manière de 7store » ou « je débute ».
-- **Les analogies diffèrent un peu de la vidéo** : fiez-vous au tableau ici ; la vidéo est une version antérieure.
 
 </details>
 
