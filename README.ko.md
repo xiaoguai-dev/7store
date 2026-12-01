@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="assets/hero.jpg" alt="편의점 안: 클립보드를 든 사장이 서 있고, 시바견 점원이 카운터 뒤에 있다" width="720">
+  <img src="assets/hero.jpg" alt="7store: 파란 앞치마를 두른 시바견 점원이 카운터 뒤에 있다" width="720">
 </p>
 
 <h1 align="center">7store</h1>
 
-<p align="center">편의점 하나로 AI 도구의 말을 알아듣기.</p>
+<p align="center">Claude Code, ChatGPT Codex, Gemini? 편의점을 떠올려 보세요.</p>
 
 <p align="center"><a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <b>한국어</b> · <a href="README.ja.md">日本語</a> · <a href="README.zh-Hant.md">繁體中文</a> · <a href="README.zh-Hans.md">简体中文</a></p>
 
-> AI 도구 때문에 머리가 아프다면, 경영 시뮬레이션 게임이라고 생각해 보세요. 당신은 편의점을 열었습니다. 당신은 사장, AI는 점원입니다.
+> context, token, skill, MCP, hook 때문에 헷갈리나요? 편의점을 떠올려 보세요. 당신은 사장이고, 일은 점원이 합니다.
 
 7store는 서랍에 넣어 두는 매뉴얼(skill)입니다. AI에게 딱 한 가지만 가르칩니다. 당신이 모르는 것을 만나면, 이 편의점에 빗대어 설명해 주라는 것. 매번 먼저 답을 말하고, 가게 안의 물건으로 이유를 설명한 뒤, 마지막에 진짜 이름을 돌려줍니다. 다음에 화면에서 보면 알아볼 수 있도록요.
 

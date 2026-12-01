@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="assets/hero.jpg" alt="A convenience store: the owner stands in the aisle with a clipboard, a Shiba Inu clerk waits behind the counter" width="720">
+  <img src="assets/hero.jpg" alt="7store: a Shiba Inu clerk in a blue apron behind the store counter" width="720">
 </p>
 
 <h1 align="center">7store</h1>
 
-<p align="center">Make sense of AI tools through one convenience store.</p>
+<p align="center">Claude Code, ChatGPT Codex, Gemini? Picture a convenience store.</p>
 
 <p align="center"><b>English</b> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ko.md">한국어</a> · <a href="README.ja.md">日本語</a> · <a href="README.zh-Hant.md">繁體中文</a> · <a href="README.zh-Hans.md">简体中文</a></p>
 
-> If AI tools make your head spin, try treating them like a store management game. You run a convenience store. You are the owner; the AI is the clerk.
+> Lost in context, tokens, skills, MCP and hooks? Picture a convenience store: you're the owner, and the clerk does the work.
 
 7store is a manual you put in the drawer (a skill). It teaches the AI one thing: when you hit something you don't understand, explain it with this convenience store. Each answer gives the plain answer first, uses something in the store to show why, and then hands you back the real name, so you recognise it the next time it shows up on screen.
 

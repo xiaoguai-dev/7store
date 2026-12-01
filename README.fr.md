@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="assets/hero.jpg" alt="Une supérette : le patron se tient dans l'allée avec un porte-bloc, un vendeur Shiba Inu attend derrière le comptoir" width="720">
+  <img src="assets/hero.jpg" alt="7store : un vendeur Shiba Inu en tablier bleu derrière le comptoir" width="720">
 </p>
 
 <h1 align="center">7store</h1>
 
-<p align="center">Comprendre les outils d'IA grâce à une supérette.</p>
+<p align="center">Claude Code, ChatGPT Codex, Gemini ? Imaginez une supérette.</p>
 
 <p align="center"><a href="README.md">English</a> · <a href="README.es.md">Español</a> · <b>Français</b> · <a href="README.de.md">Deutsch</a> · <a href="README.ko.md">한국어</a> · <a href="README.ja.md">日本語</a> · <a href="README.zh-Hant.md">繁體中文</a> · <a href="README.zh-Hans.md">简体中文</a></p>
 
-> Si les outils d'IA vous donnent mal à la tête, voyez-les comme un jeu de gestion. Vous tenez une supérette. Vous êtes le patron ; l'IA est le vendeur.
+> Perdu entre context, tokens, skills, MCP et hooks ? Imaginez une supérette : vous êtes le patron, et c'est le vendeur qui fait le travail.
 
 7store est un manuel que l'on range dans le tiroir (un skill). Il n'apprend qu'une chose à l'IA : quand vous tombez sur quelque chose que vous ne comprenez pas, vous l'expliquer avec cette supérette. Chaque réponse commence par la réponse directe, utilise un élément du magasin pour expliquer pourquoi, puis vous redonne le vrai nom, pour que vous le reconnaissiez la prochaine fois qu'il apparaît à l'écran.
 

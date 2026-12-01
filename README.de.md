@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="assets/hero.jpg" alt="Ein Späti: Der Inhaber steht mit einem Klemmbrett im Gang, ein Shiba-Inu-Verkäufer wartet hinter der Theke" width="720">
+  <img src="assets/hero.jpg" alt="7store: ein Shiba-Inu-Verkäufer mit blauer Schürze hinter der Theke" width="720">
 </p>
 
 <h1 align="center">7store</h1>
 
-<p align="center">KI-Werkzeuge verstehen – mit einem kleinen Laden um die Ecke.</p>
+<p align="center">Claude Code, ChatGPT Codex, Gemini? Stell dir einen kleinen Laden vor.</p>
 
 <p align="center"><a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <b>Deutsch</b> · <a href="README.ko.md">한국어</a> · <a href="README.ja.md">日本語</a> · <a href="README.zh-Hant.md">繁體中文</a> · <a href="README.zh-Hans.md">简体中文</a></p>
 
-> Wenn dir KI-Werkzeuge Kopfschmerzen machen, stell sie dir als Wirtschaftssimulation vor. Du führst einen kleinen Laden. Du bist der Inhaber, die KI ist der Verkäufer.
+> Verloren zwischen Context, Tokens, Skills, MCP und Hooks? Stell dir einen kleinen Laden vor: Du bist der Inhaber, und die Arbeit macht der Verkäufer.
 
 7store ist ein Handbuch, das in der Schublade liegt (ein Skill). Es bringt der KI nur eines bei: Wenn du auf etwas stößt, das du nicht verstehst, erklärt sie es dir mit diesem Laden. Jede Antwort nennt zuerst die direkte Antwort, erklärt dann mit etwas aus dem Laden das Warum und gibt dir am Ende den echten Namen zurück, damit du ihn beim nächsten Mal auf dem Bildschirm wiedererkennst.
 

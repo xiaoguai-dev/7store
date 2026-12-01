@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="assets/hero.jpg" alt="Una tienda de conveniencia: el dueño está en el pasillo con una carpeta y un dependiente Shiba Inu espera detrás del mostrador" width="720">
+  <img src="assets/hero.jpg" alt="7store: un dependiente Shiba Inu con delantal azul detrás del mostrador" width="720">
 </p>
 
 <h1 align="center">7store</h1>
 
-<p align="center">Entiende las herramientas de IA a través de una tienda de conveniencia.</p>
+<p align="center">¿Claude Code, ChatGPT Codex, Gemini? Imagina una tienda de conveniencia.</p>
 
 <p align="center"><a href="README.md">English</a> · <b>Español</b> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ko.md">한국어</a> · <a href="README.ja.md">日本語</a> · <a href="README.zh-Hant.md">繁體中文</a> · <a href="README.zh-Hans.md">简体中文</a></p>
 
-> Si las herramientas de IA te dan dolor de cabeza, piensa en ellas como un juego de gestión. Tienes una tienda de conveniencia. Tú eres el dueño; la IA es el dependiente.
+> ¿Perdido entre context, tokens, skills, MCP y hooks? Imagina una tienda de conveniencia: tú eres el dueño y el dependiente hace el trabajo.
 
 7store es un manual que guardas en el cajón (un skill). Le enseña una sola cosa a la IA: cuando encuentres algo que no entiendes, explicártelo con esta tienda. Cada respuesta empieza por la respuesta directa, usa algo de la tienda para explicar el porqué y al final te devuelve el nombre real, para que lo reconozcas la próxima vez que aparezca en pantalla.
 

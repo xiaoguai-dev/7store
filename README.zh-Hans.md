@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="assets/hero.jpg" alt="一家便利店：老板拿着板夹站在店里，柴犬店员在柜台后面" width="720">
+  <img src="assets/hero.jpg" alt="7store：穿蓝色围裙的柴犬店员站在柜台后面" width="720">
 </p>
 
 <h1 align="center">7store</h1>
 
-<p align="center">用一家便利店，听懂 AI 工具在说什么。</p>
+<p align="center">Claude Code、ChatGPT Codex、Gemini？想象一家便利店。</p>
 
 <p align="center"><a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ko.md">한국어</a> · <a href="README.ja.md">日本語</a> · <a href="README.zh-Hant.md">繁體中文</a> · <b>简体中文</b></p>
 
-> 如果用 AI 让你头很大，试试把它当成一个模拟经营游戏。你开了一家便利店。你是老板，AI 是店员。
+> context、token、skill、MCP、hook 搞得你一头雾水？想象一家便利店：你是老板，活由店员来做。
 
 7store 是一本放进抽屉的手册（一个 skill）。它只教 AI 一件事：遇到你听不懂的东西，就用这家便利店打比方给你听。每次先直接回答，再用店里的东西说明为什么，最后把真正的名字还给你，下次在屏幕上看到就认得。
 

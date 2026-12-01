@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="assets/hero.jpg" alt="コンビニの店内：クリップボードを持ったオーナーが立ち、柴犬の店員がカウンターの奥にいる" width="720">
+  <img src="assets/hero.jpg" alt="7store：青いエプロンの柴犬の店員がカウンターの奥にいる" width="720">
 </p>
 
 <h1 align="center">7store</h1>
 
-<p align="center">AI ツールの言葉を、一軒のコンビニでわかりやすく。</p>
+<p align="center">Claude Code、ChatGPT Codex、Gemini？コンビニを思い浮かべて。</p>
 
 <p align="center"><a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ko.md">한국어</a> · <b>日本語</b> · <a href="README.zh-Hant.md">繁體中文</a> · <a href="README.zh-Hans.md">简体中文</a></p>
 
-> AI を使っていて頭が痛くなったら、経営シミュレーションゲームだと思ってみてください。あなたはコンビニを開きました。あなたはオーナー、AI は店員です。
+> context、token、skill、MCP、hook で混乱していませんか？コンビニを思い浮かべてください。あなたはオーナー、仕事をするのは店員です。
 
 7store は、引き出しにしまっておくマニュアル（skill）です。AI に教えることはひとつだけ。あなたがわからない言葉に出会ったら、このコンビニにたとえて説明すること。毎回まず答えを言い、店の中のものを使って理由を説明し、最後に本当の名前を返します。次に画面で見かけたとき、わかるように。
 
