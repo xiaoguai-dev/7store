@@ -16,7 +16,7 @@ not verified yet（尚未确认）：
 它只有说明文字，不会在你的电脑上运行任何程序。
 在下面找到你用的工具，只按那一节做就行。
 
-工具：Claude Code · Codex · Gemini CLI · Cursor · GitHub Copilot · WorkBuddy / CodeBuddy Code · Qwen Code · Kiro · ChatGPT · Gemini App · Claude App
+工具：Claude Code · Codex · Gemini CLI · Grok Build（原 Cursor） · GitHub Copilot · WorkBuddy / CodeBuddy Code · Qwen Code · Kiro · ChatGPT · Gemini App · Claude App
 
 ## 获取文件（除了 Claude Code 插件装法，其他都要先做这步）
 
@@ -87,21 +87,21 @@ not verified yet（尚未确认）：
 - 还是没看到：把 Gemini CLI 退出再重新启动。
 - 文件夹多套了一层：`ls ~/.gemini/skills/7store` 要看到 `SKILL.md`。
 
-## 4. Cursor
+## 4. Grok Build（原 Cursor）
 
-**你需要先有**：装好的 Cursor；“获取文件”那一步的文件。
+**你需要先有**：装好的 Grok Build；“获取文件”那一步的文件。
 
 **一步一步做**：在终端粘贴：
 - Mac：`mkdir -p ~/.cursor/skills && cp -R ~/Downloads/7store-main/skills/7store ~/.cursor/skills/`
 - Windows：`New-Item -ItemType Directory -Force "$HOME\.cursor\skills"; Copy-Item -Recurse "$HOME\Downloads\7store-main\skills\7store" "$HOME\.cursor\skills\"`
 
-然后把 Cursor 完全退出再打开（它在启动时才找 skill）。
+然后把 Grok Build 完全退出再打开（它在启动时才找 skill）。
 
 **怎么确认装好了**：在侧边栏打开 **Customize → Skills**，看看有没有 7store。再开一个**新对话**，问“7store 怎么用？”。回答开头是加粗的 **7store**，用两三行回答你。
 
 **常见问题**
-- 列表里没有：没有重启 Cursor，或者文件夹多套了一层（`~/.cursor/skills/7store/7store/SKILL.md`）。
-- Cursor 也会读 `~/.agents/skills/`，放一份就够了。
+- 列表里没有：没有重启 Grok Build，或者文件夹多套了一层（`~/.cursor/skills/7store/7store/SKILL.md`）。
+- Grok Build 也会读 `~/.agents/skills/`，放一份就够了。
 
 ## 5. GitHub Copilot
 

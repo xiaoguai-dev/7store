@@ -30,7 +30,7 @@ These are facts that change: each section carries the date it was checked, and t
 - Compacting: `/compact`
 - Models: the GPT family (version names change often)
 
-## Gemini CLI (checked 2026-11-28; marketplace name not found)
+## Gemini CLI (checked 2026-12-01)
 Free users have moved to Antigravity CLI.
 - Standing instructions: `GEMINI.md`; global at `~/.gemini/GEMINI.md`; the file name can be changed in settings (e.g. to `AGENTS.md`)
 - Global layer: `~/.gemini/`
@@ -39,29 +39,35 @@ Free users have moved to Antigravity CLI.
 - Hooks: in `settings.json`, managed with `/hooks`
 - Memory: no separate memory file; written straight into the instruction file (cross-project into `~/.gemini/GEMINI.md`, shared project memory into the project's `GEMINI.md`), so the notebook and the notice are the same sheet here; managed with `/memory`. There is also a private per-project memory folder; path not found
 - Subagents: `~/.gemini/agents/`, project `.gemini/agents/`
-- Plugins: extension, `~/.gemini/extensions/`
+- Plugins, marketplace: extension, `~/.gemini/extensions/`; the catalog is the Gemini CLI extension gallery
 - MCP: `mcpServers` in `settings.json`
 - Compacting: `/compress`
 - Models: Gemini Pro, Flash
 
-## Cursor (checked 2026-11-28; partly not found)
-- Standing instructions: Rules. Project rules in `.cursor/rules/`, with the `.mdc` extension; there are also user rules; also reads `AGENTS.md`
-- Global layer: `~/.cursor/`
+## Grok Build (formerly Cursor; renamed 2026-11-30, checked 2026-12-01; partly not found)
+The editor is now the Grok Build desktop app, which still uses `.cursor/` paths; the old Cursor CLI is now the Grok Build TUI, which uses `~/.grok/`.
+- Standing instructions: Rules. Project rules in `.cursor/rules/`, with the `.mdc` extension; there are also user rules; also reads `AGENTS.md`; the TUI also reads `.grok/rules/`
+- Global layer: `~/.cursor/` (TUI: `~/.grok/`)
+- Settings: TUI `~/.grok/config.toml`; desktop app settings file not found
 - Skills: `~/.cursor/skills/`, `~/.agents/skills/`
 - Hooks: `~/.cursor/hooks.json`
 - Subagents: `~/.cursor/agents/`
-- Plugins, marketplace: plugin, Cursor Marketplace
+- Memory: dynamic memory (desktop app); the TUI manages memories with `/memory`; where they are stored not found
+- Plugins, marketplace: plugin, Grok Build Marketplace
 - MCP: `~/.cursor/mcp.json`
-- Not found: settings file, memory, compact command, model names
+- Compacting: `/compact` (TUI); desktop app not found
+- Models: Grok, Composer, and models from Anthropic, Google and others
 
-## GitHub Copilot (checked 2026-11-28; partly not found)
-- Standing instructions: `.github/copilot-instructions.md`, `AGENTS.md`; rules for specific paths in `.github/instructions/*.instructions.md`
+## GitHub Copilot (checked 2026-12-01)
+- Standing instructions: `.github/copilot-instructions.md`, `AGENTS.md`; rules for specific paths in `.github/instructions/*.instructions.md`; personal in `~/.copilot/copilot-instructions.md`
+- Settings (CLI): `~/.copilot/settings.json`, repository `.github/copilot/settings.json`, personal `.github/copilot/settings.local.json`; later ones override earlier ones
 - Skills: `.github/skills/<name>/SKILL.md` (also reads `.claude/skills/`, `.agents/skills/`); personal in `~/.copilot/skills/`, `~/.agents/skills/`
-- Custom assistants: custom agents, `.github/agents/<name>.md`
+- Custom assistants: custom agents, `.github/agents/<name>.md`; personal in `~/.copilot/agents/`
+- Memory: Copilot Memory; kept on GitHub, not in a file; expires after 90 days by default
 - Hooks: `.github/hooks/*.json`
 - Plugins, marketplace: plugin, plugin marketplace
 - MCP: `mcp.json`, location depends on the editor
-- Not found: memory, settings file, compact command
+- Compacting: `/compact` (CLI)
 
 ## WorkBuddy / CodeBuddy Code (Tencent, checked 2026-11-28; WorkBuddy folders 2026-11-29)
 CodeBuddy Code uses the `.codebuddy/` folder; WorkBuddy keeps its own global layer in `~/.workbuddy/` (seen in 5.11.3). WorkBuddy's on-screen names are in parentheses.
@@ -79,16 +85,18 @@ CodeBuddy Code uses the `.codebuddy/` folder; WorkBuddy keeps its own global lay
 - Scheduling: 定时任务 (WorkBuddy)
 - Custom slash commands: `.codebuddy/commands/`
 
-## Qwen Code (Alibaba, checked 2026-11-28; partly not found)
+## Qwen Code (Alibaba, checked 2026-12-01)
 - Standing instructions: `QWEN.md` (global `~/.qwen/QWEN.md`, one in the project root), personal `.qwen/QWEN.local.md`; also reads `AGENTS.md`
 - Global layer: `~/.qwen/`
 - Settings: `~/.qwen/settings.json`, project `.qwen/settings.json`; the project's override the personal ones
 - Skills: `.qwen/skills/`
 - Memory: auto memory in `~/.qwen/projects/<project>/memory/`; managed with `/memory`
 - MCP: `mcpServers` in the settings file
-- Not found: subagent path, hook location, plugins
+- Subagents: `~/.qwen/agents/`, project `.qwen/agents/`
+- Hooks: in `settings.json`; view with `/hooks`
+- Plugins: extension, `~/.qwen/extensions/`; can install Gemini CLI extensions and Claude Code plugins
 
-## Kiro (AWS, checked 2026-11-28; partly not found)
+## Kiro (AWS, checked 2026-12-01)
 - Standing instructions: steering, `.kiro/steering/`, global `~/.kiro/steering/`; on conflict the project's win; also reads `AGENTS.md`
 - Global layer: `~/.kiro/`
 - Skills: `.kiro/skills/`, `~/.kiro/skills/`
@@ -96,7 +104,10 @@ CodeBuddy Code uses the `.codebuddy/` folder; WorkBuddy keeps its own global lay
 - Custom assistants: custom agents, `.kiro/agents/`, `~/.kiro/agents/`
 - MCP: `.kiro/settings/mcp.json`, `~/.kiro/settings/mcp.json`
 - Its own: Powers, `~/.kiro/powers/` (global only)
-- Not found: memory, marketplace, specs
+- Settings (CLI): `~/.kiro/settings/cli.json`
+- Memory: Memory, stored per user account in `~/.kiro/memories/`; off by default; `/memories` in the CLI
+- Plugins, marketplace: the catalog is the Registry
+- Specs: `.kiro/specs/` (project only; each has requirements, design and tasks files)
 
 ## ChatGPT (checked 2026-11-28)
 - Project: Projects; instructions inside one are project instructions, apply only within it, and override the global custom instructions
@@ -107,19 +118,20 @@ CodeBuddy Code uses the `.codebuddy/` folder; WorkBuddy keeps its own global lay
 - Connectors: apps (connected apps)
 - Plugins: plugin; one plugin can bundle apps and skills
 
-## Gemini App (checked 2026-11-28; projects not found)
+## Gemini App (checked 2026-12-01)
+- Project: notebooks; each notebook has its own instructions
 - Custom assistants: Gems; Gems on personal accounts are becoming skills
 - Memory, standing instructions: Saved info (called Personal context in settings)
 - Connectors: Connected Apps
-- Not found: projects
 
-## Claude App (checked 2026-11-28; partly not found)
+## Claude App (checked 2026-12-01; custom assistants not found)
 - Project: Projects; instructions inside one are project instructions, its material is project knowledge
 - Standing instructions: Instructions for Claude, applied to every conversation
 - Memory: memory; each project can have its own
 - Skills: Skills
 - Connectors: connectors; custom ones go through remote MCP
-- Not found: custom assistants, plugin details
+- Plugins, marketplace: plugin, added in Customize > Plugins; the default marketplace is Anthropic's official catalog
+- Not found: custom assistants
 
 ## Not yet covered
 Windsurf (may be renamed Devin Desktop; paths changing), Trae, Doubao, Yuanbao, Tongyi Qianwen, Kimi, DeepSeek: add them once official docs are found.

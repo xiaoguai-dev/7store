@@ -15,7 +15,7 @@ Not verified yet:
 It is text only and runs no programs on your computer.
 Pick the tool you use below and follow only that section.
 
-Tools: Claude Code · Codex · Gemini CLI · Cursor · GitHub Copilot · WorkBuddy / CodeBuddy Code · Qwen Code · Kiro · ChatGPT · Gemini App · Claude App
+Tools: Claude Code · Codex · Gemini CLI · Grok Build (formerly Cursor) · GitHub Copilot · WorkBuddy / CodeBuddy Code · Qwen Code · Kiro · ChatGPT · Gemini App · Claude App
 
 ## Get the files (every tool except the Claude Code plugin route)
 
@@ -86,21 +86,21 @@ If Gemini CLI is already open, type `/skills reload` in it.
 - Still not seen: quit Gemini CLI and start it again.
 - Folder one level too deep: `ls ~/.gemini/skills/7store` must show `SKILL.md`.
 
-## 4. Cursor
+## 4. Grok Build (formerly Cursor)
 
-**What you need first**: Cursor installed; the files from "Get the files".
+**What you need first**: Grok Build installed; the files from "Get the files".
 
 **Step by step**: in Terminal, paste:
 - Mac: `mkdir -p ~/.cursor/skills && cp -R ~/Downloads/7store-main/skills/7store ~/.cursor/skills/`
 - Windows: `New-Item -ItemType Directory -Force "$HOME\.cursor\skills"; Copy-Item -Recurse "$HOME\Downloads\7store-main\skills\7store" "$HOME\.cursor\skills\"`
 
-Then quit Cursor and open it again (it looks for skills when it starts).
+Then quit Grok Build and open it again (it looks for skills when it starts).
 
 **How to check it worked**: in the sidebar open **Customize → Skills** and look for 7store. Then start a NEW chat and ask "How do I use 7store?". The reply starts with a bold **7store** and answers in two or three lines.
 
 **Common snags**
-- Not in the list: you didn't restart Cursor, or the folder is nested (`~/.cursor/skills/7store/7store/SKILL.md`).
-- Cursor also reads `~/.agents/skills/`; one copy is enough.
+- Not in the list: you didn't restart Grok Build, or the folder is nested (`~/.cursor/skills/7store/7store/SKILL.md`).
+- Grok Build also reads `~/.agents/skills/`; one copy is enough.
 
 ## 5. GitHub Copilot
 
