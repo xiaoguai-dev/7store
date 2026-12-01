@@ -1,14 +1,3 @@
-<!--
-DRAFT, 2026-11-29. Local only, not published.
-Tested on this Mac: Claude Code (plugin), Codex (~/.agents/skills/), WorkBuddy (~/.workbuddy/skills/), ChatGPT web Skills page (Chinese screen).
-From official docs, not tested here: Gemini CLI, Cursor, GitHub Copilot, Qwen Code, Kiro, Gemini App, Claude App.
-Not verified yet:
-- Get the files: Gitee's download button labels
-- WorkBuddy: importing from the 技能 page (buttons); CodeBuddy Code's personal folder ~/.codebuddy/skills/ (community sources only)
-- ChatGPT: the English button labels; which plans can upload skills
-- All Windows commands and paths (only Mac was tested)
--->
-
 # Installing 7store
 
 7store is a small manual for your AI assistant: when you say "I'm new to this" or "you lost me", it explains things by comparing them to a convenience store.

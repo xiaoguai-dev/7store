@@ -1,15 +1,3 @@
-<!--
-草稿，2026-11-29。只存本機，未發布。
-在這台 Mac 實測過：Claude Code（插件）、Codex（~/.agents/skills/）、WorkBuddy（~/.workbuddy/skills/）、ChatGPT 網頁版的 Skills 頁（簡體中文畫面）。
-依官方文件寫、這裡沒實測：Gemini CLI、Cursor、GitHub Copilot、Qwen Code、Kiro、Gemini App、Claude App。
-not verified yet（尚未確認）：
-- 取得檔案：Gitee 的下載按鈕名稱
-- WorkBuddy：從「技能」頁匯入的按鈕；CodeBuddy Code 的個人資料夾 ~/.codebuddy/skills/（只有社群文章）
-- ChatGPT：哪些方案能上傳 skill
-- Kiro、Gemini App、Claude App、Cursor 的按鈕：只確認了英文介面的名稱，中文介面怎麼寫未確認
-- 所有 Windows 指令和路徑（只在 Mac 上測過）
--->
-
 # 安裝 7store
 
 7store 是一本放進 AI 助手抽屜的小手冊：你說「我是小白」「聽不懂」，它就用便利商店打比方講給你聽。
