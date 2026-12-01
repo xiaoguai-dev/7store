@@ -46,7 +46,7 @@ Este plugin es solo texto; no ejecuta ningún programa en tu ordenador.
 <details>
 <summary>¿No usas Claude Code?</summary>
 
-En las herramientas de IA que leen carpetas de skills (como Codex), copia la carpeta `skills/7store` completa en la carpeta de skills de esa herramienta. Cómo llama cada herramienta al aviso y a los manuales está en [`tool-names.md`](skills/7store/references/tool-names.md).
+En las herramientas de IA que leen carpetas de skills (como ChatGPT Codex), copia la carpeta `skills/7store` completa en la carpeta de skills de esa herramienta. Cómo llama cada herramienta al aviso y a los manuales está en [`tool-names.md`](skills/7store/references/tool-names.md).
 
 </details>
 

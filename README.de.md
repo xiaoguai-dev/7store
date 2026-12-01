@@ -46,7 +46,7 @@ Dieses Plugin besteht nur aus Text; es führt keine Programme auf deinem Compute
 <details>
 <summary>Du nutzt nicht Claude Code?</summary>
 
-Bei KI-Werkzeugen, die Skill-Ordner lesen (etwa Codex), kopiere den ganzen Ordner `skills/7store` in den Skill-Ordner des Werkzeugs. Wie jedes Werkzeug den Aushang und die Handbücher nennt, steht in [`tool-names.md`](skills/7store/references/tool-names.md).
+Bei KI-Werkzeugen, die Skill-Ordner lesen (etwa ChatGPT Codex), kopiere den ganzen Ordner `skills/7store` in den Skill-Ordner des Werkzeugs. Wie jedes Werkzeug den Aushang und die Handbücher nennt, steht in [`tool-names.md`](skills/7store/references/tool-names.md).
 
 </details>
 

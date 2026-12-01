@@ -46,7 +46,7 @@ Ce plugin ne contient que du texte ; il n'exécute aucun programme sur votre ord
 <details>
 <summary>Vous n'utilisez pas Claude Code ?</summary>
 
-Pour les outils d'IA qui lisent des dossiers de skills (comme Codex), copiez tout le dossier `skills/7store` dans le dossier de skills de cet outil. Le nom que chaque outil donne à l'affiche et aux manuels se trouve dans [`tool-names.md`](skills/7store/references/tool-names.md).
+Pour les outils d'IA qui lisent des dossiers de skills (comme ChatGPT Codex), copiez tout le dossier `skills/7store` dans le dossier de skills de cet outil. Le nom que chaque outil donne à l'affiche et aux manuels se trouve dans [`tool-names.md`](skills/7store/references/tool-names.md).
 
 </details>
 

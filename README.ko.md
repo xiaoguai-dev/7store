@@ -46,7 +46,7 @@
 <details>
 <summary>Claude Code를 쓰지 않나요?</summary>
 
-skill 폴더를 읽는 AI 도구(예: Codex)라면 `skills/7store` 폴더 전체를 그 도구의 skills 폴더에 복사하세요. 도구마다 공지와 매뉴얼을 뭐라고 부르는지는 [`tool-names.md`](skills/7store/references/tool-names.md)에 있습니다.
+skill 폴더를 읽는 AI 도구(예: ChatGPT Codex)라면 `skills/7store` 폴더 전체를 그 도구의 skills 폴더에 복사하세요. 도구마다 공지와 매뉴얼을 뭐라고 부르는지는 [`tool-names.md`](skills/7store/references/tool-names.md)에 있습니다.
 
 </details>
 

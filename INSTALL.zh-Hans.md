@@ -16,7 +16,7 @@ not verified yet（尚未确认）：
 它只有说明文字，不会在你的电脑上运行任何程序。
 在下面找到你用的工具，只按那一节做就行。
 
-工具：Claude Code · Codex · Gemini CLI · Grok Build（原 Cursor） · GitHub Copilot · WorkBuddy / CodeBuddy Code · Qwen Code · Kiro · ChatGPT · Gemini App · Claude App
+工具：Claude Code · ChatGPT Codex · Gemini CLI · Grok Build（原 Cursor） · GitHub Copilot · WorkBuddy / CodeBuddy Code · Qwen Code · Kiro · ChatGPT · Gemini App · Claude App
 
 ## 获取文件（除了 Claude Code 插件装法，其他都要先做这步）
 
@@ -55,9 +55,9 @@ not verified yet（尚未确认）：
 - 装好了但旧对话不知道：开一个新对话。
 - 两种装法只选一种（插件或复制文件夹），不要两种都做。
 
-## 2. Codex
+## 2. ChatGPT Codex
 
-**你需要先有**：装好的 Codex（App、CLI 或编辑器插件都可以）；“获取文件”那一步的文件。
+**你需要先有**：装好的 ChatGPT Codex（App、CLI 或编辑器插件都可以）；“获取文件”那一步的文件。
 
 **一步一步做**：在终端粘贴：
 - Mac：`mkdir -p ~/.agents/skills && cp -R ~/Downloads/7store-main/skills/7store ~/.agents/skills/`
@@ -66,7 +66,7 @@ not verified yet（尚未确认）：
 **怎么确认装好了**：开一个**新对话**，问“7store 怎么用？”。回答开头是加粗的 **7store**，用两三行回答你。
 
 **常见问题**
-- Codex 一般会自己发现新的 skill；没发现的话，把 Codex 完全退出再打开。
+- ChatGPT Codex 一般会自己发现新的 skill；没发现的话，把 ChatGPT Codex 完全退出再打开。
 - 文件夹多套了一层：Mac 输入 `ls ~/.agents/skills/7store`，要看到 `SKILL.md`。如果看到的是另一个 `7store`，就是变成了 `7store/7store/SKILL.md`；把外层那个移到废纸篓，再复制一次。
 - 以后要更新：先把旧的 `~/.agents/skills/7store` 移到废纸篓，再复制一次（Windows 直接覆盖会变成上面那种多套一层）。
 
@@ -83,7 +83,7 @@ not verified yet（尚未确认）：
 **怎么确认装好了**：开一个**新对话**，问“7store 怎么用？”。回答开头是加粗的 **7store**，用两三行回答你。
 
 **常见问题**
-- Gemini CLI 也会读 `~/.agents/skills/`。如果你已经为 Codex 装在那里，它已经能用了，不要再复制一份。
+- Gemini CLI 也会读 `~/.agents/skills/`。如果你已经为 ChatGPT Codex 装在那里，它已经能用了，不要再复制一份。
 - 还是没看到：把 Gemini CLI 退出再重新启动。
 - 文件夹多套了一层：`ls ~/.gemini/skills/7store` 要看到 `SKILL.md`。
 

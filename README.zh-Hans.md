@@ -27,7 +27,7 @@
 
 ## 安装
 
-各家工具一步步的安装说明（Claude Code、Codex、ChatGPT、WorkBuddy 等）：[INSTALL.zh-Hans.md](INSTALL.zh-Hans.md)
+各家工具一步步的安装说明（Claude Code、ChatGPT Codex、ChatGPT、WorkBuddy 等）：[INSTALL.zh-Hans.md](INSTALL.zh-Hans.md)
 
 **你需要先有**：装好的 [Claude Code](https://docs.claude.com/en/docs/claude-code/setup)。
 
@@ -46,7 +46,7 @@
 <details>
 <summary>用的不是 Claude Code？</summary>
 
-会读 skill 文件夹的 AI 工具（例如 Codex），把 `skills/7store` 整个文件夹复制到那个工具的 skills 文件夹就好。各家工具把告示、手册叫成什么，写在 [`tool-names.md`](skills/7store/references/tool-names.md)。
+会读 skill 文件夹的 AI 工具（例如 ChatGPT Codex），把 `skills/7store` 整个文件夹复制到那个工具的 skills 文件夹就好。各家工具把告示、手册叫成什么，写在 [`tool-names.md`](skills/7store/references/tool-names.md)。
 
 </details>
 

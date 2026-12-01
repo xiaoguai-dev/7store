@@ -15,7 +15,7 @@ Not verified yet:
 It is text only and runs no programs on your computer.
 Pick the tool you use below and follow only that section.
 
-Tools: Claude Code · Codex · Gemini CLI · Grok Build (formerly Cursor) · GitHub Copilot · WorkBuddy / CodeBuddy Code · Qwen Code · Kiro · ChatGPT · Gemini App · Claude App
+Tools: Claude Code · ChatGPT Codex · Gemini CLI · Grok Build (formerly Cursor) · GitHub Copilot · WorkBuddy / CodeBuddy Code · Qwen Code · Kiro · ChatGPT · Gemini App · Claude App
 
 ## Get the files (every tool except the Claude Code plugin route)
 
@@ -54,9 +54,9 @@ If GitHub can't be reached, skip the two lines above. Get the files (top of this
 - Installed but the old conversation doesn't know it: start a new conversation.
 - Use one route only (plugin or copied folder), not both.
 
-## 2. Codex
+## 2. ChatGPT Codex
 
-**What you need first**: Codex installed (app, CLI or editor extension); the files from "Get the files".
+**What you need first**: ChatGPT Codex installed (app, CLI or editor extension); the files from "Get the files".
 
 **Step by step**: in Terminal, paste:
 - Mac: `mkdir -p ~/.agents/skills && cp -R ~/Downloads/7store-main/skills/7store ~/.agents/skills/`
@@ -65,7 +65,7 @@ If GitHub can't be reached, skip the two lines above. Get the files (top of this
 **How to check it worked**: start a NEW conversation and ask "How do I use 7store?". The reply starts with a bold **7store** and answers in two or three lines.
 
 **Common snags**
-- Codex usually notices new skills by itself; if it doesn't, quit Codex and open it again.
+- ChatGPT Codex usually notices new skills by itself; if it doesn't, quit ChatGPT Codex and open it again.
 - Folder one level too deep: Mac `ls ~/.agents/skills/7store` must show `SKILL.md`. If it shows another `7store`, you have `7store/7store/SKILL.md`; move the outer folder to the Trash and copy again.
 - To update later, move the old `~/.agents/skills/7store` to the Trash first, then copy again (on Windows, copying over an existing folder creates the nested mistake above).
 
@@ -82,7 +82,7 @@ If Gemini CLI is already open, type `/skills reload` in it.
 **How to check it worked**: start a NEW conversation and ask "How do I use 7store?". The reply starts with a bold **7store** and answers in two or three lines.
 
 **Common snags**
-- Gemini CLI also reads `~/.agents/skills/`. If you already installed 7store there for Codex, it is already available; don't copy it twice.
+- Gemini CLI also reads `~/.agents/skills/`. If you already installed 7store there for ChatGPT Codex, it is already available; don't copy it twice.
 - Still not seen: quit Gemini CLI and start it again.
 - Folder one level too deep: `ls ~/.gemini/skills/7store` must show `SKILL.md`.
 

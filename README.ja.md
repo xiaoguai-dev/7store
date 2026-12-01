@@ -46,7 +46,7 @@
 <details>
 <summary>Claude Code 以外を使っている場合</summary>
 
-skill フォルダを読める AI ツール（Codex など）なら、`skills/7store` フォルダごと、そのツールの skills フォルダにコピーしてください。各ツールで貼り紙やマニュアルを何と呼ぶかは [`tool-names.md`](skills/7store/references/tool-names.md) にあります。
+skill フォルダを読める AI ツール（ChatGPT Codex など）なら、`skills/7store` フォルダごと、そのツールの skills フォルダにコピーしてください。各ツールで貼り紙やマニュアルを何と呼ぶかは [`tool-names.md`](skills/7store/references/tool-names.md) にあります。
 
 </details>
 

@@ -27,7 +27,7 @@ The full set (plugins, marketplaces, subagents, MCP…) is in [`skills/7store/re
 
 ## Install
 
-Step-by-step guide for every tool (Claude Code, Codex, ChatGPT, WorkBuddy and more): [INSTALL.md](INSTALL.md)
+Step-by-step guide for every tool (Claude Code, ChatGPT Codex, ChatGPT, WorkBuddy and more): [INSTALL.md](INSTALL.md)
 
 **You need**: [Claude Code](https://docs.claude.com/en/docs/claude-code/setup), already installed.
 
@@ -46,7 +46,7 @@ This plugin is text only; it runs no programs on your computer.
 <details>
 <summary>Not using Claude Code?</summary>
 
-For AI tools that read skill folders (such as Codex), copy the whole `skills/7store` folder into that tool's skills folder. What each tool calls the notice and the manuals is in [`tool-names.md`](skills/7store/references/tool-names.md).
+For AI tools that read skill folders (such as ChatGPT Codex), copy the whole `skills/7store` folder into that tool's skills folder. What each tool calls the notice and the manuals is in [`tool-names.md`](skills/7store/references/tool-names.md).
 
 </details>
 
