@@ -18,9 +18,9 @@
 |---|---|
 | Tú (el usuario) | El dueño |
 | El modelo (Claude, GPT, Gemini) | El dependiente |
-| Una conversación | Un turno; una conversación nueva es un cambio de turno, y el siguiente dependiente no sabe nada del turno anterior |
-| Context | Todo lo que el dependiente tiene en la cabeza en este turno; cuanto más tiene, más horas extra cobra |
-| Instrucciones permanentes (como `CLAUDE.md`) | El aviso en la pared, que cada dependiente lee al empezar el turno |
+| Una conversación | Un dependiente que te atiende de principio a fin; una conversación nueva llama a otro dependiente, igual de capaz, pero que no sabe nada de lo que le dijiste al primero |
+| Context | Todo lo que este dependiente tiene en la cabeza; cuanto más tiene, más horas extra cobra |
+| Instrucciones permanentes (como `CLAUDE.md`) | El aviso en la pared, que cada dependiente lee antes de ponerse a trabajar |
 | Skill | Un manual de procedimientos en el cajón, que solo se saca cuando hace falta |
 
 La lista completa (plugins, marketplaces, subagentes, MCP…) está en [`skills/7store/references/glossary.md`](skills/7store/references/glossary.md) (en inglés).

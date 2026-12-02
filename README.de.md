@@ -18,9 +18,9 @@
 |---|---|
 | Du (der Nutzer) | Der Inhaber |
 | Das Modell (Claude, GPT, Gemini) | Der Verkäufer |
-| Ein Gespräch | Eine Schicht; ein neues Gespräch ist ein Schichtwechsel, und der nächste Verkäufer weiß nichts von der letzten Schicht |
-| Context | Alles, was der Verkäufer in dieser Schicht im Kopf hat; je mehr, desto höher die Überstundenbezahlung |
-| Dauerhafte Anweisungen (z. B. `CLAUDE.md`) | Der Aushang an der Wand, den jeder Verkäufer zu Schichtbeginn liest |
+| Ein Gespräch | Ein Verkäufer, der dich von Anfang bis Ende bedient; ein neues Gespräch holt einen anderen Verkäufer dazu, genauso fähig, aber er weiß nichts von dem, was du dem ersten gesagt hast |
+| Context | Alles, was dieser Verkäufer im Kopf hat; je mehr, desto höher die Überstundenbezahlung |
+| Dauerhafte Anweisungen (z. B. `CLAUDE.md`) | Der Aushang an der Wand, den jeder Verkäufer vor der Arbeit liest |
 | Skill | Ein Arbeitshandbuch in der Schublade, das nur bei Bedarf herausgeholt wird |
 
 Die vollständige Liste (Plugins, Marketplaces, Subagenten, MCP …) steht in [`skills/7store/references/glossary.md`](skills/7store/references/glossary.md) (auf Englisch).

@@ -18,9 +18,9 @@
 |---|---|
 | Vous (l'utilisateur) | Le patron |
 | Le modèle (Claude, GPT, Gemini) | Le vendeur |
-| Une conversation | Un service ; une nouvelle conversation, c'est un changement d'équipe, et le vendeur suivant ne sait rien du service précédent |
-| Context | Tout ce que le vendeur a en tête pendant ce service ; plus il en garde, plus les heures supplémentaires coûtent cher |
-| Instructions permanentes (comme `CLAUDE.md`) | L'affiche au mur, que chaque vendeur lit en prenant son service |
+| Une conversation | Un vendeur qui vous sert du début à la fin ; une nouvelle conversation fait venir un autre vendeur, tout aussi compétent, mais qui ne sait rien de ce que vous avez dit au premier |
+| Context | Tout ce que ce vendeur a en tête ; plus il en garde, plus les heures supplémentaires coûtent cher |
+| Instructions permanentes (comme `CLAUDE.md`) | L'affiche au mur, que chaque vendeur lit avant de se mettre au travail |
 | Skill | Un manuel de procédures dans le tiroir, sorti seulement quand il le faut |
 
 La liste complète (plugins, marketplaces, sous-agents, MCP…) se trouve dans [`skills/7store/references/glossary.md`](skills/7store/references/glossary.md) (en anglais).

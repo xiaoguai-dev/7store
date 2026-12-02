@@ -7,9 +7,10 @@ When answering in Korean, use these words for the store side, every time. Anythi
 | The user | 사장 |
 | The model | 점원 |
 | The AI assistant tool | 이 체인 |
-| A conversation | 근무 한 타임 |
-| A new conversation | 교대 |
-| Context | 점원이 이번 타임에 머릿속에 담고 있는 모든 것 |
+| A conversation | 점원 한 명 (이 대화는 처음부터 끝까지 같은 점원) |
+| A new conversation | 다른 점원을 부르기 |
+| Compacting a conversation | 잠깐 쪽잠 (자기 전에 요점을 메모에 적어 둠) |
+| Context | 이 점원이 머릿속에 담고 있는 모든 것 |
 | Usage | 점원의 급여(기본급＋야근 수당) |
 | Token | 점원 급여의 계산 단위 |
 | Standing instructions | 벽에 붙은 공지 |

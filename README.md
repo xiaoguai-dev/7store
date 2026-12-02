@@ -18,9 +18,9 @@
 |---|---|
 | You (the user) | The owner |
 | The model (Claude, GPT, Gemini) | The clerk |
-| A conversation | One shift; a new conversation is a shift change, and the next clerk knows nothing of the last shift |
-| Context | Everything the clerk is holding in mind this shift; the more they hold, the higher the overtime pay |
-| Standing instructions (such as `CLAUDE.md`) | The notice on the wall, read by every clerk at the start of a shift |
+| A conversation | One clerk serving you; a new conversation calls over another clerk, just as capable but knowing nothing of what you told the first |
+| Context | Everything this clerk is holding in mind; the more they hold, the higher the overtime pay |
+| Standing instructions (such as `CLAUDE.md`) | The notice on the wall, read by every clerk before starting work |
 | Skill | An SOP manual in the drawer, taken out only when needed |
 
 The full set (plugins, marketplaces, subagents, MCP…) is in [`skills/7store/references/glossary.md`](skills/7store/references/glossary.md).

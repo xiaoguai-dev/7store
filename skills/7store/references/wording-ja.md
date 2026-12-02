@@ -7,9 +7,10 @@ When answering in Japanese, use these words for the store side, every time. Anyt
 | The user | オーナー |
 | The model | 店員 |
 | The AI assistant tool | このチェーン |
-| A conversation | ひとつのシフト |
-| A new conversation | シフト交代 |
-| Context | 店員がこのシフトで頭に入れているものすべて |
+| A conversation | ひとりの店員（この会話は最初から最後まで同じ店員） |
+| A new conversation | 別の店員を呼ぶ |
+| Compacting a conversation | ちょっと仮眠（寝る前に要点をメモに書く） |
+| Context | この店員が頭に入れているものすべて |
 | Usage | 店員の給料（基本給＋残業代） |
 | Token | 店員の給料の計算単位 |
 | Standing instructions | 壁の貼り紙 |

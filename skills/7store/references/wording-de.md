@@ -7,9 +7,10 @@ When answering in German, use these words for the store side, every time. Anythi
 | The user | Der Inhaber |
 | The model | Der Verkäufer |
 | The AI assistant tool | Diese Kette |
-| A conversation | Eine Schicht |
-| A new conversation | Ein Schichtwechsel |
-| Context | Alles, was der Verkäufer in dieser Schicht im Kopf hat |
+| A conversation | Ein Verkäufer (vom Anfang bis zum Ende dieses Gesprächs derselbe) |
+| A new conversation | Einen anderen Verkäufer dazuholen |
+| Compacting a conversation | Ein kurzes Nickerchen (vorher das Wichtigste auf einen Zettel schreiben) |
+| Context | Alles, was dieser Verkäufer im Kopf hat |
 | Usage | Der Lohn des Verkäufers (Grundlohn + Überstundenbezahlung) |
 | Token | Die Abrechnungseinheit für den Lohn des Verkäufers |
 | Standing instructions | Der Aushang an der Wand |

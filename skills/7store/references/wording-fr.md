@@ -7,9 +7,10 @@ When answering in French, use these words for the store side, every time. Anythi
 | The user | Le patron |
 | The model | Le vendeur |
 | The AI assistant tool | Cette chaîne |
-| A conversation | Un service |
-| A new conversation | Un changement d'équipe |
-| Context | Tout ce que le vendeur a en tête pendant ce service |
+| A conversation | Un vendeur (le même du début à la fin de cette conversation) |
+| A new conversation | Faire venir un autre vendeur |
+| Compacting a conversation | Une petite sieste (en notant d'abord l'essentiel sur un papier) |
+| Context | Tout ce que ce vendeur a en tête |
 | Usage | Le salaire du vendeur (salaire de base + heures supplémentaires) |
 | Token | L'unité de calcul du salaire du vendeur |
 | Standing instructions | L'affiche au mur |
