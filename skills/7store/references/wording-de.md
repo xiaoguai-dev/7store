@@ -10,6 +10,7 @@ When answering in German, use these words for the store side, every time. Anythi
 | A conversation | Ein Verkäufer (vom Anfang bis zum Ende dieses Gesprächs derselbe) |
 | A new conversation | Einen anderen Verkäufer dazuholen |
 | Compacting a conversation | Ein kurzes Nickerchen (vorher das Wichtigste auf einen Zettel schreiben) |
+| Several conversations at once | Mehrere Verkäufer arbeiten gleichzeitig, jeder für sich (bei Bedarf geben sie sich Nachrichten weiter) |
 | Context | Alles, was dieser Verkäufer im Kopf hat |
 | Usage | Der Lohn des Verkäufers (Grundlohn + Überstundenbezahlung) |
 | Token | Die Abrechnungseinheit für den Lohn des Verkäufers |

@@ -10,6 +10,7 @@ When answering in Japanese, use these words for the store side, every time. Anyt
 | A conversation | ひとりの店員（この会話は最初から最後まで同じ店員） |
 | A new conversation | 別の店員を呼ぶ |
 | Compacting a conversation | ちょっと仮眠（寝る前に要点をメモに書く） |
+| Several conversations at once | 何人かの店員が同時にそれぞれ働く（必要なら伝言し合える） |
 | Context | この店員が頭に入れているものすべて |
 | Usage | 店員の給料（基本給＋残業代） |
 | Token | 店員の給料の計算単位 |

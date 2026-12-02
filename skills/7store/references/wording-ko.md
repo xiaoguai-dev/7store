@@ -10,6 +10,7 @@ When answering in Korean, use these words for the store side, every time. Anythi
 | A conversation | 점원 한 명 (이 대화는 처음부터 끝까지 같은 점원) |
 | A new conversation | 다른 점원을 부르기 |
 | Compacting a conversation | 잠깐 쪽잠 (자기 전에 요점을 메모에 적어 둠) |
+| Several conversations at once | 여러 점원이 동시에 각자 일함(필요하면 서로 말을 전할 수 있음) |
 | Context | 이 점원이 머릿속에 담고 있는 모든 것 |
 | Usage | 점원의 급여(기본급＋야근 수당) |
 | Token | 점원 급여의 계산 단위 |

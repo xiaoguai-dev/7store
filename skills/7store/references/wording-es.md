@@ -10,6 +10,7 @@ When answering in Spanish, use these words for the store side, every time. Anyth
 | A conversation | Un dependiente (el mismo de principio a fin de esta conversación) |
 | A new conversation | Llamar a otro dependiente |
 | Compacting a conversation | Una siesta corta (antes apunta lo importante en una nota) |
+| Several conversations at once | Varios dependientes trabajando a la vez, cada uno a lo suyo (si hace falta, se pasan recados) |
 | Context | Todo lo que este dependiente tiene en la cabeza |
 | Usage | El sueldo del dependiente (sueldo base + horas extra) |
 | Token | La unidad con que se calcula el sueldo del dependiente |

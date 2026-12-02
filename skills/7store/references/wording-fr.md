@@ -10,6 +10,7 @@ When answering in French, use these words for the store side, every time. Anythi
 | A conversation | Un vendeur (le même du début à la fin de cette conversation) |
 | A new conversation | Faire venir un autre vendeur |
 | Compacting a conversation | Une petite sieste (en notant d'abord l'essentiel sur un papier) |
+| Several conversations at once | Plusieurs vendeurs travaillent en même temps, chacun de son côté (au besoin, ils se passent des messages) |
 | Context | Tout ce que ce vendeur a en tête |
 | Usage | Le salaire du vendeur (salaire de base + heures supplémentaires) |
 | Token | L'unité de calcul du salaire du vendeur |
