@@ -28,6 +28,7 @@ When answering in French, use these words for the store side, every time. Anythi
 | Install | Déballer le kit et l'installer |
 | A project | Une succursale |
 | Files, folders | Un fichier est un article en rayon, un dossier est un rayon |
+| Markdown file | Fichier MD (du texte brut avec quelques signes simples) |
 | Global | Le siège |
 | The tool's settings | Le règlement du magasin |
 | Permissions | La carte d'autorisation que le patron donne au vendeur |

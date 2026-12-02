@@ -28,6 +28,7 @@ When answering in German, use these words for the store side, every time. Anythi
 | Install | Das Paket auspacken und einrichten |
 | A project | Eine Filiale |
 | Files, folders | Eine Datei ist eine Ware im Regal, ein Ordner ist ein Regal |
+| Markdown file | MD-Datei (reiner Text mit ein paar einfachen Zeichen) |
 | Global | Die Zentrale |
 | The tool's settings | Die Ladenordnung |
 | Permissions | Die Erlaubniskarte, die der Inhaber dem Verkäufer gibt |

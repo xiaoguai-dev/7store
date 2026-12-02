@@ -28,6 +28,7 @@ When answering in Japanese, use these words for the store side, every time. Anyt
 | Install | 箱を開けて設置すること |
 | A project | ひとつの支店 |
 | Files, folders | ファイルは棚の商品、フォルダは棚 |
+| Markdown file | MD ファイル（簡単な記号を少し加えただけのテキスト） |
 | Global | 本部 |
 | The tool's settings | 店のルール |
 | Permissions | オーナーが店員に渡す許可証 |

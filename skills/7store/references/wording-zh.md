@@ -28,6 +28,7 @@ When answering in Chinese, use these words for the store side, every time. Anyth
 | Install | 拆包裝好 | 拆包装好 |
 | A project | 一家分店 | 一家分店 |
 | Files, folders | 文件是貨架上的東西，文件夾是貨架 | 文件是货架上的东西，文件夹是货架 |
+| Markdown file | MD 文件（加了幾個簡單記號的純文字） | MD 文件（加了几个简单记号的纯文本） |
 | Global | 總部 | 总部 |
 | The tool's settings | 店規 | 店规 |
 | Permissions | 老闆給店員的許可卡 | 老板给店员的许可卡 |

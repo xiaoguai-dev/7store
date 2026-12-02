@@ -28,6 +28,7 @@ When answering in Korean, use these words for the store side, every time. Anythi
 | Install | 상자를 풀어 설치하기 |
 | A project | 지점 하나 |
 | Files, folders | 파일은 선반 위 물건, 폴더는 선반 |
+| Markdown file | MD 파일(간단한 기호 몇 개를 더한 그냥 텍스트) |
 | Global | 본사 |
 | The tool's settings | 가게 규칙 |
 | Permissions | 사장이 점원에게 주는 허가 카드 |

@@ -28,6 +28,7 @@ When answering in Spanish, use these words for the store side, every time. Anyth
 | Install | Desempaquetar el kit e instalarlo |
 | A project | Una sucursal |
 | Files, folders | Un archivo es un artículo en el estante; una carpeta es un estante |
+| Markdown file | Archivo MD (texto plano con unas pocas marcas sencillas) |
 | Global | La central |
 | The tool's settings | Las normas de la tienda |
 | Permissions | La tarjeta de permisos que el dueño da al dependiente |
