@@ -19,6 +19,8 @@ When answering in German, use these words for the store side, every time. Anythi
 | Memory | Das Notizbuch des Ladens |
 | Hook | Der Signalton |
 | MCP server, connector | Das Gerät einer fremden Firma im Laden (wie ein Geldautomat oder ein Drucker) |
+| System prompt | Die Dienstanweisung, die die Kette jedem Verkäufer mitgibt |
+| MCP server instructions | Die Bedienungshinweise, die die fremde Firma an ihr Gerät klebt |
 | Subagent | Ein Verkäufer, der für eine einzige Aufgabe geholt wird |
 | Plugin | Ein Branchenpaket |
 | Marketplace | Der Bestellkatalog |

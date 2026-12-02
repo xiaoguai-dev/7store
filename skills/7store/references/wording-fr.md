@@ -19,6 +19,8 @@ When answering in French, use these words for the store side, every time. Anythi
 | Memory | Le cahier du magasin |
 | Hook | Le bip d'alerte |
 | MCP server, connector | La machine d'une entreprise extérieure installée dans le magasin (comme un distributeur de billets ou une imprimante) |
+| System prompt | Les consignes que la chaîne donne à chaque vendeur |
+| MCP server instructions | Le mode d'emploi que l'entreprise extérieure colle sur sa machine |
 | Subagent | Un vendeur appelé pour une seule tâche |
 | Plugin | Un kit métier |
 | Marketplace | Le catalogue de commande |

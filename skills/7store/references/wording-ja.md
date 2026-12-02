@@ -19,6 +19,8 @@ When answering in Japanese, use these words for the store side, every time. Anyt
 | Memory | 店のノート |
 | Hook | お知らせ音 |
 | MCP server, connector | 外の会社が店に置いている機械（銀行の ATM、プリンターなど） |
+| System prompt | このチェーンが店員全員に渡す勤務心得 |
+| MCP server instructions | 外の会社が機械に貼っている使い方の説明 |
 | Subagent | ひとつの仕事のために呼ばれた店員 |
 | Plugin | 業務パック |
 | Marketplace | 注文カタログ |

@@ -19,6 +19,8 @@ When answering in Chinese, use these words for the store side, every time. Anyth
 | Memory | 店裡的筆記本 | 店里的笔记本 |
 | Hook | 提示音 | 提示音 |
 | MCP server, connector | 外面公司放在店裡的機器（像銀行的 ATM、打印機） | 外面公司放在店里的机器（像银行的 ATM、打印机） |
+| System prompt | 這家連鎖發給每位店員的上班須知 | 这家连锁发给每位店员的上班须知 |
+| MCP server instructions | 外面公司貼在機器上的使用說明 | 外面公司贴在机器上的使用说明 |
 | Subagent | 為一件事叫來的店員 | 为一件事叫来的店员 |
 | Plugin | 業務包 | 业务包 |
 | Marketplace | 訂購目錄 | 订购目录 |

@@ -19,6 +19,8 @@ When answering in Spanish, use these words for the store side, every time. Anyth
 | Memory | El cuaderno de la tienda |
 | Hook | El pitido de aviso |
 | MCP server, connector | La máquina de una empresa de fuera puesta en la tienda (como un cajero automático o una impresora) |
+| System prompt | Las indicaciones que la cadena da a cada dependiente |
+| MCP server instructions | Las instrucciones que la empresa de fuera pega en su máquina |
 | Subagent | Un dependiente llamado para una sola tarea |
 | Plugin | Un kit de trabajo |
 | Marketplace | El catálogo de pedidos |

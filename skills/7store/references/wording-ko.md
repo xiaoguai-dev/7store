@@ -19,6 +19,8 @@ When answering in Korean, use these words for the store side, every time. Anythi
 | Memory | 가게 노트 |
 | Hook | 알림음 |
 | MCP server, connector | 외부 회사가 가게에 둔 기계(은행 ATM, 프린터 같은) |
+| System prompt | 이 체인이 모든 점원에게 주는 근무 수칙 |
+| MCP server instructions | 외부 회사가 기계에 붙여 둔 사용 안내 |
 | Subagent | 한 가지 일을 위해 부른 점원 |
 | Plugin | 업무 꾸러미 |
 | Marketplace | 주문 카탈로그 |
