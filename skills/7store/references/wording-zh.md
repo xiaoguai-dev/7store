@@ -9,6 +9,7 @@ When answering in Chinese, use these words for the store side, every time. Anyth
 | The AI assistant tool | 這家連鎖 | 这家连锁 |
 | A conversation | 一班 | 一班 |
 | A new conversation | 換班 | 换班 |
+| Compacting a conversation | 小睡一下（睡前把重點寫在便條上） | 小睡一下（睡前把重点写在便条上） |
 | Context | 這一班腦子裡裝著的所有東西 | 这一班脑子里装着的所有东西 |
 | Usage | 店員的薪水（底薪＋加班費） | 店员的薪水（底薪＋加班费） |
 | Token | 店員薪水的計價單位 | 店员薪水的计价单位 |
