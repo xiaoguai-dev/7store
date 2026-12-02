@@ -15,7 +15,7 @@
 | Global (the layer shared by every project on this computer or account) | Headquarters | What headquarters issues, every branch has; a branch can add its own |
 | Skill | An SOP manual | Kept in a drawer; taken out only for that task; headquarters' manuals are in every branch, and a branch can keep its own |
 | The tool's settings | The store's operating rules | The store system enforces them, no clerk has to remember; a branch's rules can override headquarters' |
-| Standing instructions (instruction file, custom instructions) | The notice on the wall | The owner's standing orders, read in full by every clerk before starting work; the clerk can still slip, so anything that must never fail goes to the operating rules or an alert beep |
+| Standing instructions (instruction file, custom instructions) | The notice on the wall | The owner's standing orders, read in full by every clerk before starting work; the more rules on it, the more easily the important one gets lost among them, so keep it short; the clerk can still slip, so anything that must never fail goes to the operating rules or an alert beep |
 | Memory | The store notebook | Facts and instructions the clerks noted down themselves; later clerks can read them too |
 | A program (software, an app) | The store's equipment | Like the cash register or coffee machine; the tools and commands the clerk can use are some of these machines; the AI assistant tool itself is the whole store, not a machine in it |
 | Code | The steps the equipment runs | A manual is written for the clerk to read; code is written for the equipment to run |
