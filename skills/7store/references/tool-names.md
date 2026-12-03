@@ -133,5 +133,11 @@ CodeBuddy Code uses the `.codebuddy/` folder; WorkBuddy keeps its own global lay
 - Plugins, marketplace: plugin, added in Customize > Plugins; the default marketplace is Anthropic's official catalog
 - Not found: custom assistants
 
+## Doubao Work / Doubao CLI (ByteDance, checked 2026-12-04; only the CLI is documented)
+- Standing instructions: `AGENTS.md` in the project (source: https://www.doubao.com/work/docs/zh-cn/doubao-cli)
+- Skills: pick them with `/skills`
+- Resuming an earlier conversation: `/resume`
+- Not found: whether the desktop app's Work mode (the window, not the CLI) reads `AGENTS.md`
+
 ## Not yet covered
-Windsurf (may be renamed Devin Desktop; paths changing), Trae, Doubao, Yuanbao, Tongyi Qianwen, Kimi, DeepSeek: add them once official docs are found.
+Windsurf (may be renamed Devin Desktop; paths changing), Trae, Yuanbao, Tongyi Qianwen, Kimi, DeepSeek: add them once official docs are found.
